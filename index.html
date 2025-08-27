@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ganesh Chaturthi Blessing Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container glass-card">
+    <h1> Happy Ganesh Chaturthi </h1>
+
+    <img src="Ganesh.png" alt="Lord Ganesh" class="ganesh-image">
+
+    <input type="text" id="name" placeholder="Enter your name" class="input" />
+
+    <select id="gender" class="input">
+      <option value="" disabled selected>Select Gender</option>
+      <option value="male">Male</option>
+      <option value="female">Female</option>
+    </select>
+
+    <select id="lifeType" class="input">
+      <option value="" disabled selected>Select Life Type</option>
+      <option value="work">Work Life</option>
+      <option value="daily">Daily Life</option>
+    </select>
+
+    <button id="generateBtn" class="btn">✨ Get Blessing</button>
+
+    <div id="blessingOutput" class="blessing-card"></div>
+
+    <div class="watermark">Copyrights @ Deepan Chakravarthy</div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

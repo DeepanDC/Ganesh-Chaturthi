@@ -1,0 +1,144 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  /* Brighter, festive gradient */
+  background: linear-gradient(135deg, #FFD700, #FF8C00, #FF6347); /* Gold, Dark Orange, Tomato */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+  color: #333; /* Darker text for better contrast on a light background */
+}
+
+.container {
+  width: 100%;
+  max-width: 500px;
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  position: relative;
+}
+
+.glass-card {
+  /* Lighter glass effect for a brighter theme */
+  background: rgba(255, 255, 255, 0.6); /* More visible white with transparency */
+  backdrop-filter: blur(20px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15); /* Softer, slightly larger shadow */
+  border: 1px solid rgba(255, 255, 255, 0.4); /* Clearer white border */
+  animation: fadeIn 1s ease-out; /* Simple fade-in animation */
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+h1 {
+  color: #8B4513; /* SaddleBrown - rich, traditional color */
+  font-size: clamp(1.8rem, 4.5vw, 2.8rem); /* Slightly larger for emphasis */
+  margin-bottom: 25px;
+  font-weight: 800; /* Extra bold */
+  letter-spacing: 1.5px;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.1); /* Subtle text shadow */
+}
+
+.ganesh-image {
+  max-width: 70%; /* Slightly larger image */
+  height: auto;
+  margin: 15px auto 30px auto;
+  border-radius: 20px; /* More rounded corners */
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2); /* Enhanced shadow */
+  display: block;
+  animation: popIn 0.8s ease-out; /* Pop-in animation for the image */
+}
+
+@keyframes popIn {
+  from { transform: scale(0.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.input {
+  width: 100%;
+  margin: 10px 0;
+  padding: 16px; /* Slightly larger padding */
+  border-radius: 12px; /* More rounded input fields */
+  border: 1px solid rgba(0, 0, 0, 0.1); /* Subtle border */
+  font-size: clamp(1rem, 2vw, 1.2rem); /* Adjusted font size for readability */
+  background: rgba(255, 255, 255, 0.8); /* Lighter input background */
+  color: #444; /* Darker text */
+  backdrop-filter: blur(10px); /* Slightly stronger blur */
+  box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.05); /* Softer inner shadow */
+  transition: all 0.3s ease;
+}
+
+.input::placeholder {
+  color: #777; /* Clearer placeholder text */
+}
+
+.input:focus {
+  outline: none;
+  background: rgba(255, 255, 255, 0.95);
+  border-color: #FF8C00; /* Accent color on focus */
+  box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.08), 0 0 0 3px rgba(255, 140, 0, 0.2); /* Outer glow on focus */
+}
+
+.btn {
+  width: 100%;
+  padding: 16px; /* Larger button */
+  margin-top: 30px; /* More space above button */
+  font-size: clamp(1.1rem, 2.8vw, 1.4rem); /* Larger font for button */
+  background: linear-gradient(90deg, #FFD700, #FF8C00); /* Golden to Orange gradient for button */
+  color: #FFF;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 700;
+  letter-spacing: 1px;
+  box-shadow: 0 4px 15px rgba(255, 140, 0, 0.3); /* Subtle button shadow */
+  text-transform: uppercase; /* Uppercase for more impact */
+}
+
+.btn:hover {
+  background: linear-gradient(90deg, #FF8C00, #FF6347); /* Shift gradient on hover */
+  transform: translateY(-3px) scale(1.02); /* More pronounced lift and slight scale */
+  box-shadow: 0 6px 20px rgba(255, 140, 0, 0.4);
+}
+
+.blessing-card {
+  margin-top: 35px; /* More space below button */
+  padding: 25px; /* Larger padding for blessing card */
+  font-size: clamp(1.2rem, 2.8vw, 1.5rem); /* Larger font for blessing text */
+  color: #4B0082; /* Indigo - a rich, deep color for blessing text */
+  background: rgba(255, 255, 255, 0.7); /* Lighter background for blessing card */
+  border-radius: 18px; /* More rounded corners */
+  backdrop-filter: blur(15px); /* Stronger blur for blessing card */
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.15); /* Softer shadow */
+  word-wrap: break-word;
+  line-height: 1.7; /* Improved readability */
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  font-weight: 600; /* Make blessing text a bit bolder */
+  animation: slideIn 1s ease-out forwards; /* Slide-in animation for blessing */
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateX(-20px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+.watermark {
+  margin-top: 35px;
+  font-size: 0.95rem;
+  color: rgba(51, 51, 51, 0.6); /* Darker, slightly more visible watermark */
+  text-align: center;
+  position: relative;
+  z-index: 1;
+  padding-top: 10px;
+  letter-spacing: 0.5px;
+}
